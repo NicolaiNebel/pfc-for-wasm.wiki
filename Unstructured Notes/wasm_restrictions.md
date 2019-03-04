@@ -39,15 +39,14 @@ given by their signature. Indirect calls take as an argument a type parameter
 that specifies the type. The same goes for *br_if*, iirc.
 
 ## Validation
-
-    - Simple type system, to make type checking possible in a single pass.
-    - Every sequence of instructions in the program has a function type that
-    denotes the state of the stack before and after the instructions. This
-    perhaps explains the structured control flow?
-    - If we have non-nested control flow constructs, then the type of a label
-    may depend on any number of jumps anywhere in the function body. **Does
-    this make it impossible to type a program in one pass? Can it make it
-    impossible to type some programs at all?**
+- Simple type system, to make type checking possible in a single pass.
+- Every sequence of instructions in the program has a function type that
+  denotes the state of the stack before and after the instructions. This
+  perhaps explains the structured control flow?
+- If we have non-nested control flow constructs, then the type of a label
+  may depend on any number of jumps anywhere in the function body. **Does
+  this make it impossible to type a program in one pass? Can it make it
+  impossible to type some programs at all?**
 
 
 ### From the [spec](https://www.w3.org/TR/wasm-core-1): Execution
