@@ -40,7 +40,7 @@ Typed Assembly Language. It exists. Need to read more.
 - Read up on Wasm linking convention. Can it be used as a template for bundling
   proofs with binaries?
 - Read Anders Starcke Henriksens thesis. Write half a page of notes, be
-  especially mindful of the loic used for proofs.
+  especially mindful of the logic used for proofs.
 - Make the use cases more concrete and fleshed out: Design types of proofs that
   it would be great to be able to write in our framework and figure out the
   types of properties they could be described as. Write out half a page of
