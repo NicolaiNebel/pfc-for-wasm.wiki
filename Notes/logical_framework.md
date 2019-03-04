@@ -77,3 +77,7 @@ evaluation into, say, Twelf and then use LF to encode the types and proofs in
 our system and rely on the already existing framework to do some lifting for us?
 
 How would this affect the formalization of our cases?
+
+Also, what on earth about type soundness? We have type soundness for Wasm, we
+have it for ct-wasm, but we will not have it when the proofs we bundle with the
+binary introduce types. So it seems to me like we need some other scheme.
