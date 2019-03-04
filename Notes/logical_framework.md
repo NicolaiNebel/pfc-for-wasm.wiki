@@ -11,10 +11,10 @@
 
 From the wikipedia page:
 
-"a logical framework provides a means to define (or present) a logic as a
-signature in a higher-order type theory in such a way that provability of a
-formula in the original logic reduces to a type inhabitation problem in the
-framework type theory."
+> a logical framework provides a means to define (or present) a logic as a
+> signature in a higher-order type theory in such a way that provability of a
+> formula in the original logic reduces to a type inhabitation problem in the
+> framework type theory.
 
 What does all this mean? What we want a LF to be capable of is *expressing* type
 systems by a *signature*. So, apparently, we need a **higher-order type
