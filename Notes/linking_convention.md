@@ -25,8 +25,6 @@ It's afaict important that the proof section specifies three things:
 - The properties being proven, such as what data is considered secret and which
   functions are considered trusted wrt. CT-wasm
 - The proof of the promised properties
-- Some sort of cryptographic signature such that the proof cannot be tampered
-  with
 
 For *CT-wasm* this would mean that the contract
 somehow defines the secret values it is protecting. Users should be able to
